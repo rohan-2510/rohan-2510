@@ -49,22 +49,6 @@ Possible capabilities: summarization, data lookup, workflow automation.
 
 ---
 
-## 📊 GitHub Analytics
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=rohan-2510&show_icons=true&theme=tokyonight" alt="stats" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=rohan-2510&theme=tokyonight" alt="streak" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=rohan-2510&layout=compact&theme=tokyonight" alt="langs" />
-</p>
-
----
-
 ## 🤝 Connect With Me
 📫 **Email:** *rohangavada8005@gmail.com*  
 🔗 **LinkedIn:** *www.linkedin.com/in/rohan-gavada-00b541286*
