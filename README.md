@@ -5,7 +5,7 @@
 🎓 MCA, PES University, Bengaluru | 🇮🇳 Bengaluru, India
 🚀 Actively looking for full-time opportunities as a Full-Stack Developer
 
-I build web and mobile applications end-to-end — from REST APIs and database design to responsive frontends. Currently exploring fitness & nutrition tech and sharpening my problem-solving through competitive programming.
+I build web and mobile applications end-to-end - from REST APIs and database design to responsive frontends. Currently exploring fitness & nutrition tech and sharpening my problem-solving through competitive programming.
 
 ---
 
@@ -47,18 +47,16 @@ Android app for comprehensive calorie and macronutrient tracking — lets users 
 ### 🔹 Taekwondo Academy Management System
 Full-stack web app for a martial arts training center with role-based authentication. Students can book trial classes, track attendance, and monitor belt progression; admins get a dashboard to manage students, trial requests, and contact messages. JWT-based auth, built to support 100+ student enrollments with a responsive UI.
 **Tech:** React, Node.js, Express, MongoDB
-🔗 *(add repo link here)*
-
-### 🔹 Market Demand Classification
-ML classifier predicting crop demand (Low/Medium/High) from state, city, season, and climate/supply-demand data, using Decision Tree, Random Forest, and XGBoost.
-**Tech:** Python, scikit-learn
-🔗 [Project link](https://github.com/rohan-2510/Market-demand)
+🔗 [Project link](https://github.com/rohan-2510/RTC-F)
 
 ---
 
 ## 💼 Experience
 
-- **Frontend Developer Intern** — Techplement
+- **MERN Stack Development Intern** — Shree Revanasiddeshwar Swamy Kshetra Abhivruddhi Trust (Feb 2026 – May 2026)
+  Contributed to the design and development of a web and mobile application built on the MERN stack with React Native. Worked under the guidance of the Manager, Trust & Testimonials, gaining hands-on experience across the full development lifecycle. Tech: React, React Native, Node.js, Express, MongoDB
+
+- **Frontend Developer Intern** — Techplement(May 2024 - June 2024)
   Built responsive web interfaces with HTML, CSS, and JavaScript following modern development practices.
 
 ---
@@ -66,8 +64,8 @@ ML classifier predicting crop demand (Low/Medium/High) from state, city, season,
 ## 🤝 Connect With Me
 
 📫 **Email:** rohangavada8005@gmail.com
-🔗 **LinkedIn:** [rohan-gavada-00b541286](http://www.linkedin.com/in/rohan-gavada-00b541286)
-🌐 **Portfolio:** *(add your Vercel link here)*
+🔗 **LinkedIn:** [rohan-gavada](http://www.linkedin.com/in/rohan-gavada)
+🌐 **Portfolio:** 
 
 ---
 
